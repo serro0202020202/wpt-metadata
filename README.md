@@ -40,4 +40,4 @@ Where
 You can contribute to the wpt-metadata repo by sending out a PR directly or through the Triage Metadata API available for trusted third parties.
 
 ### Triage Metadata API for trusted third parties
-See [/api/metadat/triage](https://github.com/web-platform-tests/wpt.fyi/tree/main/api#apimetadatatriage) for more information.
+See [/api/metadat/triage](https://github.com/web-platform-tests/wpt.fyi/tree/main/api#apimetadatatriage) for more information.https://github.com/web-platform-tests/wpt
